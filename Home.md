@@ -149,7 +149,7 @@ Nice. A few things left: condlist, on_job_descr and description. Let's start wit
 
 There are no condlists in WTF. Next.
 
-#### Stop but for real?
+__Stop but for real?__
 
 There kinda are. WTF calls them `actions`. We'll be writing pure lua instead of condlists. Here's how it will look:
 
