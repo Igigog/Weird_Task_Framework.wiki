@@ -701,7 +701,7 @@ entities: [
 ]
 ```
 
-### Rewards
+## Rewards
 
 So, what are we left with?
 
